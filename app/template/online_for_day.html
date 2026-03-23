@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="x-apple-disable-message-reformatting" />
+    <title>HRMS Emailer</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style type="text/css">
+      *,
+      table,
+      td,
+      div,
+      h1,
+      p {
+        font-family: "Lato", sans-serif !important;
+      }
+    </style>
+  </head>
+
+  <body style="margin: 0px; padding: 0px; background-color: #edf0f2">
+    <table
+      role="presentation"
+      style="
+        width: 100%;
+        border-collapse: collapse;
+        border: 0;
+        border-spacing: 0;
+        max-width: 650px;
+        margin: 45px auto;
+      "
+    >
+      <tr>
+        <td align="center">
+          <img
+            style="width: 200px; margin-bottom: 15px"
+            src="data:image/png;base64, [logo_name_base64]" alt="Company Logo"
+          />
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table
+            style="
+              width: 100%;
+              border-collapse: collapse;
+              border: 0;
+              border-spacing: 0;
+              box-shadow: 0px 0px 20px rgb(0 0 0 / 10%);
+              border-radius: 8px;
+              background-color: #fff;
+            "
+          >
+            <tr>
+              <td
+                align="center"
+                style="
+                  margin: 0px auto;
+                  display: block;
+                  border-radius: 10px 10px 0px 0px;
+                  background-color: #1d322f;
+                  padding: 30px 15px;
+                  padding-bottom: 25px;
+                "
+              >
+                <img
+                  src="data:image/png;base64, [logo_base64]" alt="Company Logo"
+                  style="width: 100%; max-width: 125px; margin: 0 auto"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td style="padding: 0 15px">
+                <table
+                  style="
+                    width: 100%;
+                    max-width: 450px;
+                    margin: 40px auto;
+                    border-collapse: collapse;
+                    border: 0;
+                  "
+                >
+                  <tr>
+                    <td style="padding: 20px 0; padding-top: 0">
+                      <h1
+                        style="
+                          margin: 0;
+                          font-size: 25px;
+                          font-weight: 600;
+                          color: #333;
+                          margin-bottom: 10px;
+                        "
+                      >
+                        <strong>Online for the day - $date</strong><br />
+                      </h1>
+                        <br/>
+                      <p
+                        style="
+                          margin: 10;
+                          font-size: 18px;
+                          font-weight: normal;
+                          color: #333;
+                          line-height: 24px;
+                        "
+                      >
+                        This is <b>$employee_name</b>, I'm online for the day.
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p
+            style="
+              text-align: center;
+              margin: 0;
+              font-size: 14px;
+              color: #333;
+              margin-top: 15px;
+              padding: 0 15px;
+            "
+          >
+            Caution: Please do not reply to this email.
+          </p>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>

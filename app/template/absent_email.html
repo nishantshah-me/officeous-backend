@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="x-apple-disable-message-reformatting" />
+    <title>HRMS Emailer</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&display=swap"
+      rel="stylesheet"
+    />
+
+    <style type="text/css">
+      *,
+      table,
+      td,
+      div,
+      h1,
+      p {
+        font-family: "Lato", sans-serif !important;
+      }
+    </style>
+  </head>
+
+  <body style="margin: 0px; padding: 0px; background-color: #edf0f2">
+    <table
+      role="presentation"
+      style="
+        width: 100%;
+        border-collapse: collapse;
+        border: 0;
+        border-spacing: 0;
+        max-width: 650px;
+        margin: 45px auto;
+      "
+    >
+      <tr>
+        <td align="center">
+          <img
+            style="width: 200px; margin-bottom: 15px"
+            src="data:image/png;base64, [logo_name_base64]" alt="Company Logo"
+          />
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <table
+            style="
+              width: 100%;
+              border-collapse: collapse;
+              border: 0;
+              border-spacing: 0;
+              box-shadow: 0px 0px 20px rgb(0 0 0 / 10%);
+              border-radius: 8px;
+              background-color: #fff;
+            "
+          >
+            <tr>
+              <td
+                align="center"
+                style="
+                  margin: 0px auto;
+                  display: block;
+                  border-radius: 10px 10px 0px 0px;
+                  background-color: #1d322f;
+                  padding: 30px 15px;
+                  padding-bottom: 25px;
+                "
+              >
+                <img
+                  src="data:image/png;base64, [logo_base64]" alt="Company Logo"
+                  style="width: 100%; max-width: 125px; margin: 0 auto"
+                />
+              </td>
+            </tr>
+            <tr>
+              <td style="padding: 0 15px">
+                <table
+                  style="
+                    width: 100%;
+                    max-width: 450px;
+                    margin: 40px auto;
+                    border-collapse: collapse;
+                    border: 0;
+                  "
+                >
+                  <tr>
+                    <td style="padding: 20px 0; padding-top: 0">
+                      <h1
+                        style="
+                          margin: 0;
+                          font-size: 25px;
+                          font-weight: 600;
+                          color: #333;
+                          margin-bottom: 10px;
+                        "
+                      >
+                        <strong>Attendance Update - $date</strong><br />
+                      </h1>
+                      <p
+                        style="
+                          margin: 0;
+                          font-size: 16px;
+                          font-weight: normal;
+                          color: #333;
+                          line-height: 24px;
+                        "
+                      >
+                        Hi <b>$employee_name</b>,
+                      </p>
+                      <p
+                        style="
+                          margin: 0;
+                          font-size: 16px;
+                          font-weight: normal;
+                          color: #333;
+                          line-height: 24px;
+                          margin-top: 10px;
+                        "
+                      >
+                        This email is to follow up on your attendance record for <b>$date</b> according to the attendance portal. The system shows you were absent on that day.
+                      </p>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      style="
+                        border-top: solid 1px #ddd;
+                        padding: 20px 0;
+                        padding-bottom: 10px;
+                      "
+                    >
+                      <h4
+                        style="
+                          margin: 0;
+                          font-size: 17px;
+                          font-weight: 600;
+                          color: #333;
+                          line-height: 24px;
+                          margin-bottom: 5px;
+                        "
+                      >
+                        Action Required:
+                      </h4>
+                      <ul style="padding-inline-start: 15px; margin: 0">
+                        <li
+                          style="
+                            list-style-type: disc;
+                            font-size: 15px;
+                            line-height: 28px;
+                            font-weight: normal;
+                            color: #333;
+                          "
+                        >
+                          If you were actually working on <b>$date</b>, please inform your manager or the HR and confirm the hours you worked. We can then update the attendance portal accordingly.
+                        </li>
+                        <li
+                          style="
+                            list-style-type: disc;
+                            font-size: 15px;
+                            line-height: 28px;
+                            font-weight: normal;
+                            color: #333;
+                          "
+                        >
+                          If you were indeed absent on <b>$date</b>, please let your manager know the reason for your absence.
+                        </li>
+                      </ul>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding: 20px 0;">
+                      <p
+                        style="
+                          margin: 0;
+                          font-size: 16px;
+                          font-weight: normal;
+                          color: #333;
+                          line-height: 24px;
+                          margin-top: 10px;
+                        "
+                      >
+                        Thank you for your cooperation in ensuring accurate attendance records.
+                      </p>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <p
+            style="
+              text-align: center;
+              margin: 0;
+              font-size: 14px;
+              color: #333;
+              margin-top: 15px;
+              padding: 0 15px;
+            "
+          >
+            Caution: Please do not reply to this email.
+          </p>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
